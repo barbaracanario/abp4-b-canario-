@@ -25,3 +25,5 @@ Bárbara Canario Lorca
 3. Luego de eso se recorren los productos que hay en el carrito a través de un bucle con `for` (en el caso del código refactorizado un `forEach`) para generar una boleta.
 
 NOTA: *Se le pide a la IA que refactorice el código, el resultado es el que enlaza al HTML, no obstante dejo los dos archivos para la revisión.* 
+
+URL: [text](https://github.com/barbaracanario/abp4-b-canario-.git) 
