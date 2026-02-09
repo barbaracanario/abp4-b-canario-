@@ -26,4 +26,4 @@ Bárbara Canario Lorca
 
 NOTA: *Se le pide a la IA que refactorice el código, el resultado es el que enlaza al HTML, no obstante dejo los dos archivos para la revisión.* 
 
-URL: [text](https://github.com/barbaracanario/abp4-b-canario-.git) 
+URL: [Github](https://github.com/barbaracanario/abp4-b-canario-.git) 
